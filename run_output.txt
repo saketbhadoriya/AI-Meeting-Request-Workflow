@@ -1,0 +1,85 @@
+{
+  "event_id": "EVT-001",
+  "status": "awaiting_human_approval",
+  "request_summary": {
+    "name": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "duration_minutes": 30,
+    "preferred_date": "2026-12-14"
+  },
+  "suggested_slots": [
+    {
+      "date": "2026-12-14",
+      "start": "10:00",
+      "end": "10:30"
+    },
+    {
+      "date": "2026-12-14",
+      "start": "11:00",
+      "end": "11:30"
+    }
+  ],
+  "connector_attempts": 1,
+  "message": "Sample slots found. Human approval is required before any booking action.",
+  "external_action_performed": false
+}
+{
+  "event_id": "EVT-002",
+  "status": "rejected",
+  "validation_errors": [
+    "A valid email address is required."
+  ],
+  "suggested_slots": [],
+  "external_action_performed": false
+}
+{
+  "event_id": "EVT-003",
+  "status": "awaiting_human_approval",
+  "request_summary": {
+    "name": "Karan Mehta",
+    "email": "karan@example.com",
+    "duration_minutes": 30,
+    "preferred_date": "Any sample date"
+  },
+  "suggested_slots": [
+    {
+      "date": "2026-12-14",
+      "start": "10:00",
+      "end": "10:30"
+    },
+    {
+      "date": "2026-12-14",
+      "start": "11:00",
+      "end": "11:30"
+    },
+    {
+      "date": "2026-12-15",
+      "start": "14:00",
+      "end": "14:30"
+    }
+  ],
+  "connector_attempts": 2,
+  "message": "Sample slots found. Human approval is required before any booking action.",
+  "external_action_performed": false
+}
+{
+  "event_id": "EVT-001",
+  "status": "duplicate_ignored",
+  "message": "Repeated event detected; no second processing was performed.",
+  "suggested_slots": [],
+  "external_action_performed": false
+}
+
+Completed 4 event(s). Results saved to: /mnt/data/meeting_request_workflow/logs/results.json
+Execution log saved to: /mnt/data/meeting_request_workflow/logs/workflow.log
+Safety check: this prototype performed no external action.
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

@@ -1,0 +1,5 @@
+logs/*.log
+logs/results.json
+__pycache__/
+*.pyc
+.venv/

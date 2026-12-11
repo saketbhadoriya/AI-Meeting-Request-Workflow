@@ -1,0 +1,35 @@
+[
+  {
+    "event_id": "EVT-001",
+    "name": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "duration_minutes": 30,
+    "preferred_date": "2026-12-20",
+    "message": "Please schedule a 30-minute meeting on 14 December."
+  },
+  {
+    "event_id": "EVT-002",
+    "name": "Ananya Patel",
+    "email": "not-an-email",
+    "duration_minutes": 30,
+    "preferred_date": "2026-12-14",
+    "message": "I need a meeting, but my email is invalid."
+  },
+  {
+    "event_id": "EVT-003",
+    "name": "Karan Mehta",
+    "email": "karan@example.com",
+    "duration_minutes": 30,
+    "preferred_date": "",
+    "message": "Please find any 30-minute slot.",
+    "simulate_connector_failure": true
+  },
+  {
+    "event_id": "EVT-001",
+    "name": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "duration_minutes": 30,
+    "preferred_date": "2026-12-14",
+    "message": "Repeated copy of the first event."
+  }
+]
